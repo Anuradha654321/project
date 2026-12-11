@@ -1,0 +1,124 @@
+2026-12-11 14:50:55,343 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 14:50:55,343 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 14:50:55,343 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 14:50:55,343 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 14:50:55,358 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample1_generated.py
+2026-12-11 14:50:55,358 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 14:50:55,363 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample2_generated.py
+2026-12-11 14:50:55,366 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 14:50:55,369 - INFO - report_generator - JSON report generated: reports\quality_report.json
+2026-12-11 14:50:55,370 - INFO - report_generator - HTML report generated: reports\quality_report.html
+2026-12-11 14:52:00,470 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 14:52:00,472 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 14:52:00,475 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 14:52:00,476 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 14:52:00,478 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample1_generated.py
+2026-12-11 14:52:00,479 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 14:52:00,482 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample2_generated.py
+2026-12-11 14:52:00,484 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 14:52:00,486 - INFO - report_generator - JSON report generated: reports\quality_report.json
+2026-12-11 14:52:00,487 - INFO - report_generator - HTML report generated: reports\quality_report.html
+2026-12-11 14:52:56,581 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 14:52:56,584 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 14:52:56,587 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 14:52:56,587 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 14:52:56,590 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample1_generated.py
+2026-12-11 14:52:56,591 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 14:52:56,596 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample2_generated.py
+2026-12-11 14:52:56,597 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 14:52:56,599 - INFO - report_generator - JSON report generated: reports\quality_report.json
+2026-12-11 14:52:56,601 - INFO - report_generator - HTML report generated: reports\quality_report.html
+2026-12-11 14:54:48,812 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 14:54:48,812 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 14:54:48,812 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 14:54:48,812 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 14:54:48,812 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample1_generated.py
+2026-12-11 14:54:48,812 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 14:54:48,812 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample2_generated.py
+2026-12-11 14:54:48,827 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 14:54:48,827 - INFO - report_generator - JSON report generated: reports\quality_report.json
+2026-12-11 14:54:48,827 - INFO - report_generator - HTML report generated: reports\quality_report.html
+2026-12-11 14:54:58,593 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 14:54:58,593 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 14:54:58,609 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 14:54:58,609 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 14:54:58,609 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 14:54:58,609 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 14:54:58,609 - INFO - report_generator - JSON report generated: reports\quality_report.json
+2026-12-11 14:54:58,609 - INFO - report_generator - HTML report generated: reports\quality_report.html
+2026-12-11 15:09:01,562 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 15:09:01,567 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 15:09:01,567 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 15:09:01,572 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\AppData\Local\Temp\cqa_9oneqbny\reports\generated_tests\test_sample1_generated.py
+2026-12-11 15:09:01,586 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 15:09:01,590 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\AppData\Local\Temp\cqa_9oneqbny\reports\generated_tests\test_sample2_generated.py
+2026-12-11 15:09:01,640 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_9oneqbny\reports\quality_report.txt
+2026-12-11 15:09:01,643 - INFO - report_generator - JSON report generated: C:\Users\Admin\AppData\Local\Temp\cqa_9oneqbny\reports\quality_report.json
+2026-12-11 15:09:01,645 - INFO - report_generator - HTML report generated: C:\Users\Admin\AppData\Local\Temp\cqa_9oneqbny\reports\quality_report.html
+2026-12-11 15:09:01,714 - INFO - app - UI analysis of Bundled sample files: 2 file(s), 0 failed
+2026-12-11 15:09:03,352 - INFO - analyzer - Analysis complete for up.py: Score=88, Issues=4
+2026-12-11 15:09:03,352 - INFO - assistant - Generated 4 suggestions for up.py
+2026-12-11 15:09:03,356 - INFO - assistant - Generated 1 contract tests in C:\Users\Admin\AppData\Local\Temp\cqa_z57z9qco\reports\generated_tests\test_up_generated.py
+2026-12-11 15:09:03,372 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_z57z9qco\reports\quality_report.txt
+2026-12-11 15:09:03,373 - INFO - report_generator - JSON report generated: C:\Users\Admin\AppData\Local\Temp\cqa_z57z9qco\reports\quality_report.json
+2026-12-11 15:09:03,374 - INFO - report_generator - HTML report generated: C:\Users\Admin\AppData\Local\Temp\cqa_z57z9qco\reports\quality_report.html
+2026-12-11 15:09:03,422 - INFO - app - UI analysis of 1 uploaded file(s): 1 file(s), 0 failed
+2026-12-11 15:12:19,978 - INFO - analyzer - Analysis complete for test.py: Score=83, Issues=5
+2026-12-11 15:12:19,978 - INFO - assistant - Generated 5 suggestions for test.py
+2026-12-11 15:12:19,985 - INFO - assistant - Generated 2 contract tests in C:\Users\Admin\AppData\Local\Temp\cqa_3r0y9lu6\reports\generated_tests\test_test_generated.py
+2026-12-11 15:12:19,999 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_3r0y9lu6\reports\quality_report.txt
+2026-12-11 15:12:20,000 - INFO - report_generator - JSON report generated: C:\Users\Admin\AppData\Local\Temp\cqa_3r0y9lu6\reports\quality_report.json
+2026-12-11 15:12:20,002 - INFO - report_generator - HTML report generated: C:\Users\Admin\AppData\Local\Temp\cqa_3r0y9lu6\reports\quality_report.html
+2026-12-11 15:12:20,069 - INFO - app - UI analysis of 1 uploaded file(s): 1 file(s), 0 failed
+2026-12-11 15:15:41,757 - INFO - analyzer - Analysis complete for regularexpression.py: Score=99, Issues=1
+2026-12-11 15:15:41,757 - INFO - assistant - Generated 1 suggestions for regularexpression.py
+2026-12-11 15:15:41,762 - INFO - assistant - Generated 0 contract tests in C:\Users\Admin\AppData\Local\Temp\cqa_2tr0tks8\reports\generated_tests\test_regularexpression_generated.py
+2026-12-11 15:15:41,777 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_2tr0tks8\reports\quality_report.txt
+2026-12-11 15:15:41,780 - INFO - report_generator - JSON report generated: C:\Users\Admin\AppData\Local\Temp\cqa_2tr0tks8\reports\quality_report.json
+2026-12-11 15:15:41,782 - INFO - report_generator - HTML report generated: C:\Users\Admin\AppData\Local\Temp\cqa_2tr0tks8\reports\quality_report.html
+2026-12-11 15:15:41,824 - INFO - app - UI analysis of 1 uploaded file(s): 1 file(s), 0 failed
+2026-12-11 15:58:33,736 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 15:58:33,758 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 15:58:33,758 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 15:58:33,758 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 15:58:33,758 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_report_15jiz1e7\quality_report.txt
+2026-12-11 15:58:46,057 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 15:58:46,059 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 15:58:46,062 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 15:58:46,062 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 15:58:46,066 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample1_generated.py
+2026-12-11 15:58:46,067 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 15:58:46,070 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample2_generated.py
+2026-12-11 15:58:46,073 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 16:00:59,810 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 16:00:59,812 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 16:00:59,816 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 16:00:59,816 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 16:00:59,819 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample1_generated.py
+2026-12-11 16:00:59,819 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 16:00:59,823 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample2_generated.py
+2026-12-11 16:00:59,825 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 16:01:22,711 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 16:01:22,715 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 16:01:22,716 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 16:01:22,716 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 16:01:22,720 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_report_5mhe_182\quality_report.txt
+2026-12-11 16:01:53,929 - INFO - analyzer - Analysis complete for test.py: Score=83, Issues=5
+2026-12-11 16:01:53,929 - INFO - assistant - Generated 5 suggestions for test.py
+2026-12-11 16:01:53,930 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_report_1ikmkix8\quality_report.txt
+2026-12-11 16:07:47,715 - INFO - __main__ - Scanning 2 Python file(s)
+2026-12-11 16:07:47,717 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 16:07:47,721 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 16:07:47,721 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 16:07:47,724 - INFO - assistant - Generated 3 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample1_generated.py
+2026-12-11 16:07:47,724 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 16:07:47,729 - INFO - assistant - Generated 6 contract tests in C:\Users\Admin\Downloads\New folder\project\reports\generated_tests\test_sample2_generated.py
+2026-12-11 16:07:47,730 - INFO - report_generator - Text report generated: reports\quality_report.txt
+2026-12-11 16:08:27,654 - INFO - analyzer - Analysis complete for sample1.py: Score=49, Issues=15
+2026-12-11 16:08:27,658 - INFO - analyzer - Analysis complete for sample2.py: Score=34, Issues=20
+2026-12-11 16:08:27,658 - INFO - assistant - Generated 14 suggestions for sample1.py
+2026-12-11 16:08:27,659 - INFO - assistant - Generated 14 suggestions for sample2.py
+2026-12-11 16:08:27,663 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_report_0uycxaoe\quality_report.txt
+2026-12-11 16:39:13,286 - INFO - analyzer - Analysis complete for test.py: Score=83, Issues=5
+2026-12-11 16:39:13,286 - INFO - assistant - Generated 5 suggestions for test.py
+2026-12-11 16:39:13,289 - INFO - report_generator - Text report generated: C:\Users\Admin\AppData\Local\Temp\cqa_report_c_8a_kt4\quality_report.txt

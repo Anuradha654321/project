@@ -1,0 +1,34 @@
+AI-ASSISTED DEVELOPMENT EVIDENCE: SUGGESTIONS REVIEW
+
+A. Suggestions produced by the tool for sample_files/sample1.py (score 49/100)
+
+  Priority: score is 49/100; fix high and medium severity items first.
+  Line 1 (<module>): Add a module docstring at the top describing the file's purpose.
+  Line 22 (Student): Add a docstring that states what it does, its arguments and its return value.
+  Line 7 (average): Add a docstring that states what it does, its arguments and its return value.
+  Line 7 (average): Annotate the parameters with types, e.g. 'name: str'.
+  Line 7 (average): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  Line 14 (load_scores): Use None as the default and create the list/dict/set inside the function body.
+  Line 18 (load_scores): Catch specific exceptions (e.g. ValueError) instead of a bare 'except:'.
+  (... remaining suggestions cover Student.__init__ and Student.grade.)
+
+B. Review decisions
+
+  - Kept: suggestions are one per (issue type, element), so they do not repeat per parameter.
+  - Kept: priority line when score is below 60.
+  - Improved: the test generator originally joined blocks with an extra newline, which added
+    blank lines between generated tests. Changed to a plain join.
+  - Improved: analyzer previously double counted methods and ignored async def. Fixed and covered
+    by specs/analyzer.spec.
+  - Improved: the Gauge specs replaced the pytest suite (13 scenarios in specs/).
+  - Improved: the dashboard runs analysis in memory and offers only the text report download.
+
+C. Verification
+
+  - gauge run specs: 4 specifications, 13 scenarios, all passed.
+  - python main.py sample_files: exit code 0, scores 49 and 34 match the penalty table in README.md.
+  - Streamlit AppTest: no exceptions on first load or after running the sample analysis.
+
+D. Limitation
+
+  The assistant is rule-based and offline. It is not a language model, and no API key was used.

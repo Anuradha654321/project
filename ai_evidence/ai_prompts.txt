@@ -1,0 +1,29 @@
+AI-ASSISTED DEVELOPMENT EVIDENCE: PROMPTS USED
+
+Tool: GitHub Copilot (Copilot SDK in VS Code), used as an AI coding assistant.
+
+1. Task prompt (initial request)
+   "Create a developer utility that scans selected Python source files and produces a basic
+   code-quality/documentation report, with AI assistance used for improvement suggestions and
+   test generation. ... use current project folder and make changes if there are any, dont use
+   any api key, make sure you complete all the tasks."
+
+2. Design prompts
+   - "Review the existing scaffold (analyzer.py, models.py, scanner.py, logger_setup.py,
+     report_generator_new.py) and list bugs before changing anything."
+   - "Rewrite the analyzer so methods are not double counted, async functions are counted, and
+     the score is an integer."
+   - "Add rules for missing docstrings, missing parameter and return type hints, mutable
+     defaults, bare except and long or long-argument functions."
+   - "Generate pytest contract tests for each public function in a source file, loaded by path,
+     so they can be run from the generated folder."
+   - "Build a text report with an issues-by-type breakdown and a list of files that could not
+     be analyzed."
+   - "Migrate the tests to Gauge (specs and Python step implementations) and remove pytest."
+   - "Build a Streamlit dashboard with Plotly gauges and a text report download, with a
+     UI/UX-focused layout."
+
+3. Verification prompts
+   - "Run the tool on sample_files and check the counts and scores by hand."
+   - "Run gauge run specs and fix any failing steps."
+   - "Smoke test the Streamlit app with AppTest and check for exceptions after a run."

@@ -1,0 +1,119 @@
+================================================================================
+CODE QUALITY ANALYSIS REPORT
+Generated: 2026-12-11 16:07:47
+================================================================================
+
+OVERALL SUMMARY
+--------------------------------------------------------------------------------
+Total Files Analyzed: 2
+Total Functions: 11
+Total Classes: 3
+Total Issues Found: 35
+Average Quality Score: 41.5/100
+
+ISSUES BY TYPE
+--------------------------------------------------------------------------------
+missing_param_hint           16
+missing_docstring            8
+missing_return_hint          7
+missing_module_docstring     1
+mutable_default              1
+bare_except                  1
+too_many_arguments           1
+
+DETAILED ANALYSIS BY FILE
+================================================================================
+
+File: sample1.py
+Path: C:\Users\Admin\Downloads\New folder\project\sample_files\sample1.py
+Lines of Code: 37
+Functions: 4
+Classes: 1
+Imports: 1
+Has Main Guard: Yes
+Quality Score: 49/100
+
+Issues Found (15):
+  1. [LOW] Line 1: Module is missing a docstring.
+  2. [HIGH] Line 22: Class 'Student' is missing a docstring.
+  3. [HIGH] Line 7: Function 'average' is missing a docstring.
+  4. [MEDIUM] Line 7: Parameter 'scores' in function 'average' is missing a type annotation.
+  5. [MEDIUM] Line 7: Function 'average' is missing a return type annotation.
+  6. [HIGH] Line 14: Function 'load_scores' is missing a docstring.
+  7. [MEDIUM] Line 14: Parameter 'path' in function 'load_scores' is missing a type annotation.
+  8. [MEDIUM] Line 14: Parameter 'default' in function 'load_scores' is missing a type annotation.
+  9. [MEDIUM] Line 14: Function 'load_scores' is missing a return type annotation.
+  10. [MEDIUM] Line 14: Function 'load_scores' uses a mutable default argument; use None instead.
+  11. [MEDIUM] Line 23: Parameter 'name' in function 'Student.__init__' is missing a type annotation.
+  12. [MEDIUM] Line 23: Parameter 'scores' in function 'Student.__init__' is missing a type annotation.
+  13. [HIGH] Line 27: Function 'Student.grade' is missing a docstring.
+  14. [MEDIUM] Line 27: Function 'Student.grade' is missing a return type annotation.
+  15. [MEDIUM] Line 18: Bare 'except:' in 'load_scores' catches every exception, including KeyboardInterrupt.
+
+Suggested Improvements:
+  1. Priority: score is 49/100; fix high and medium severity items first.
+  2. Line 1 (<module>): Add a module docstring at the top describing the file's purpose.
+  3. Line 22 (Student): Add a docstring that states what it does, its arguments and its return value.
+  4. Line 7 (average): Add a docstring that states what it does, its arguments and its return value.
+  5. Line 7 (average): Annotate the parameters with types, e.g. 'name: str'.
+  6. Line 7 (average): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  7. Line 14 (load_scores): Add a docstring that states what it does, its arguments and its return value.
+  8. Line 14 (load_scores): Annotate the parameters with types, e.g. 'name: str'.
+  9. Line 14 (load_scores): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  10. Line 14 (load_scores): Use None as the default and create the list/dict/set inside the function body.
+  11. Line 23 (Student.__init__): Annotate the parameters with types, e.g. 'name: str'.
+  12. Line 27 (Student.grade): Add a docstring that states what it does, its arguments and its return value.
+  13. Line 27 (Student.grade): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  14. Line 18 (load_scores): Catch specific exceptions (e.g. ValueError) instead of a bare 'except:'.
+
+--------------------------------------------------------------------------------
+
+File: sample2.py
+Path: C:\Users\Admin\Downloads\New folder\project\sample_files\sample2.py
+Lines of Code: 88
+Functions: 7
+Classes: 2
+Imports: 2
+Has Main Guard: Yes
+Quality Score: 34/100
+
+Issues Found (20):
+  1. [HIGH] Line 18: Function 'build_invoice' is missing a docstring.
+  2. [MEDIUM] Line 18: Parameter 'customer' in function 'build_invoice' is missing a type annotation.
+  3. [MEDIUM] Line 18: Parameter 'items' in function 'build_invoice' is missing a type annotation.
+  4. [MEDIUM] Line 18: Parameter 'tax' in function 'build_invoice' is missing a type annotation.
+  5. [MEDIUM] Line 18: Parameter 'discount' in function 'build_invoice' is missing a type annotation.
+  6. [MEDIUM] Line 18: Parameter 'currency' in function 'build_invoice' is missing a type annotation.
+  7. [MEDIUM] Line 18: Parameter 'notes' in function 'build_invoice' is missing a type annotation.
+  8. [MEDIUM] Line 18: Parameter 'priority' in function 'build_invoice' is missing a type annotation.
+  9. [MEDIUM] Line 18: Function 'build_invoice' is missing a return type annotation.
+  10. [LOW] Line 18: Function 'build_invoice' takes 7 parameters (limit 5).
+  11. [MEDIUM] Line 62: Parameter 'value' in function 'format_money' is missing a type annotation.
+  12. [MEDIUM] Line 62: Parameter 'symbol' in function 'format_money' is missing a type annotation.
+  13. [MEDIUM] Line 62: Function 'format_money' is missing a return type annotation.
+  14. [HIGH] Line 67: Function 'fetch_status' is missing a docstring.
+  15. [MEDIUM] Line 67: Parameter 'order_id' in function 'fetch_status' is missing a type annotation.
+  16. [MEDIUM] Line 67: Function 'fetch_status' is missing a return type annotation.
+  17. [HIGH] Line 78: Function 'OrderBook.add' is missing a docstring.
+  18. [MEDIUM] Line 78: Parameter 'order' in function 'OrderBook.add' is missing a type annotation.
+  19. [MEDIUM] Line 78: Function 'OrderBook.add' is missing a return type annotation.
+  20. [HIGH] Line 81: Function 'OrderBook.total' is missing a docstring.
+
+Suggested Improvements:
+  1. Priority: score is 34/100; fix high and medium severity items first.
+  2. Line 18 (build_invoice): Add a docstring that states what it does, its arguments and its return value.
+  3. Line 18 (build_invoice): Annotate the parameters with types, e.g. 'name: str'.
+  4. Line 18 (build_invoice): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  5. Line 18 (build_invoice): Group related parameters into a dataclass or a single options object.
+  6. Line 62 (format_money): Annotate the parameters with types, e.g. 'name: str'.
+  7. Line 62 (format_money): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  8. Line 67 (fetch_status): Add a docstring that states what it does, its arguments and its return value.
+  9. Line 67 (fetch_status): Annotate the parameters with types, e.g. 'name: str'.
+  10. Line 67 (fetch_status): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  11. Line 78 (OrderBook.add): Add a docstring that states what it does, its arguments and its return value.
+  12. Line 78 (OrderBook.add): Annotate the parameters with types, e.g. 'name: str'.
+  13. Line 78 (OrderBook.add): Add a return annotation, e.g. '-> int', or '-> None' when nothing is returned.
+  14. Line 81 (OrderBook.total): Add a docstring that states what it does, its arguments and its return value.
+
+--------------------------------------------------------------------------------
+

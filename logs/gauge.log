@@ -1,0 +1,356 @@
+11-12-2026 15:56:42.830 [Gauge] [DEBUG] Created gauge_screenshots_dir at C:\Users\Admin\Downloads\New folder\project\.gauge\screenshots
+11-12-2026 15:56:42.833 [Gauge] [DEBUG] Plugin python is already installed.
+11-12-2026 15:56:42.835 [Gauge] [INFO] Installing required plugins.
+11-12-2026 15:56:42.835 [Gauge] [DEBUG] Installing plugin 'html-report'
+11-12-2026 15:56:42.835 [Gauge] [DEBUG] Gathering metadata for html-report
+11-12-2026 15:56:42.835 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=python&o=windows&a=amd64
+11-12-2026 15:56:43.334 [Gauge] [DEBUG] Downloading https://github.com/getgauge/html-report/releases/download/v4.4.11/html-report-4.4.11-windows.x86_64.zip
+11-12-2026 15:56:43.820 [Gauge] [DEBUG] Checking updates...
+11-12-2026 15:56:43.822 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=python&o=windows&a=amd64
+11-12-2026 15:56:45.006 [Gauge] [DEBUG] Installing plugin html-report 4.4.11
+11-12-2026 15:56:45.585 [Gauge] [INFO] Successfully installed plugin 'html-report' version 4.4.11
+11-12-2026 15:56:45.585 [Gauge] [DEBUG] Installing plugin 'screenshot'
+11-12-2026 15:56:45.585 [Gauge] [DEBUG] Gathering metadata for screenshot
+11-12-2026 15:56:45.585 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python&o=windows&a=amd64
+11-12-2026 15:56:45.692 [Gauge] [DEBUG] Downloading https://github.com/getgauge/gauge_screenshot/releases/download/v1.0.4/screenshot-1.0.4-windows.x86_64.zip
+11-12-2026 15:56:46.383 [Gauge] [DEBUG] Installing plugin screenshot 1.0.4
+11-12-2026 15:56:46.834 [Gauge] [INFO] Successfully installed plugin 'screenshot' version 1.0.4
+11-12-2026 15:56:46.834 [Gauge] [DEBUG] Parsing started.
+11-12-2026 15:56:46.834 [Gauge] [DEBUG] Started concepts parsing.
+11-12-2026 15:56:46.839 [Gauge] [DEBUG] 0 concepts parsing completed.
+11-12-2026 15:56:46.840 [Gauge] [DEBUG] Started specifications parsing.
+11-12-2026 15:56:46.844 [Gauge] [DEBUG] 4 specifications parsing completed.
+11-12-2026 15:56:46.844 [Gauge] [DEBUG] Parsing completed.
+11-12-2026 15:56:54.862 [python] [INFO] Python: 3.10.11
+11-12-2026 15:56:54.862 [python] [DEBUG] Loading step implementations from C:\Users\Admin\Downloads\New folder\project\step_impl dirs.
+11-12-2026 15:56:55.304 [python] [DEBUG] Starting grpc server..
+11-12-2026 15:56:55.326 [Gauge] [DEBUG] Attempting to connect to grpc server at port: 58206
+11-12-2026 15:56:55.326 [Gauge] [DEBUG] Successfully made the connection with runner with port: 58206
+11-12-2026 15:56:55.326 [Gauge] [DEBUG] Validation started.
+11-12-2026 15:56:55.374 [Gauge] [DEBUG] Validation completed.
+11-12-2026 15:56:55.374 [Gauge] [DEBUG] Run started
+11-12-2026 15:56:55.374 [Gauge] [DEBUG] Initialising suite data store.
+11-12-2026 15:56:55.470 [Gauge] [INFO] # Analyzer specification
+11-12-2026 15:56:55.473 [Gauge] [INFO] ## Counts functions, methods, classes and imports once
+11-12-2026 15:56:55.474 [Gauge] [DEBUG] * Given the source file "specs/data/counts.py"
+11-12-2026 15:56:55.480 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.494 [Gauge] [DEBUG] * Then the function count is "3"
+11-12-2026 15:56:55.498 [Gauge] [DEBUG] * Then the class count is "1"
+11-12-2026 15:56:55.501 [Gauge] [DEBUG] * Then the import count is "2"
+11-12-2026 15:56:55.503 [Gauge] [DEBUG] * Then there are no issues
+11-12-2026 15:56:55.506 [Gauge] [DEBUG] * Then the quality score is "100"
+
+11-12-2026 15:56:55.511 [Gauge] [INFO] ## Methods skip self and flag missing docstrings and parameter hints
+11-12-2026 15:56:55.512 [Gauge] [DEBUG] * Given the source file "specs/data/method_hints.py"
+11-12-2026 15:56:55.518 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.530 [Gauge] [DEBUG] * Then the issue type "missing_docstring" appears "1" times
+11-12-2026 15:56:55.533 [Gauge] [DEBUG] * Then the issue type "missing_param_hint" appears "1" times
+11-12-2026 15:56:55.535 [Gauge] [DEBUG] * Then the issue type "missing_return_hint" does not appear
+
+11-12-2026 15:56:55.540 [Gauge] [INFO] ## Bare except and mutable default arguments are flagged
+11-12-2026 15:56:55.542 [Gauge] [DEBUG] * Given the source file "specs/data/risky.py"
+11-12-2026 15:56:55.547 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.580 [Gauge] [DEBUG] * Then the issue type "bare_except" appears "1" times
+11-12-2026 15:56:55.583 [Gauge] [DEBUG] * Then the issue type "mutable_default" appears "1" times
+
+11-12-2026 15:56:55.588 [Gauge] [INFO] ## Functions longer than 50 statements are flagged
+11-12-2026 15:56:55.590 [Gauge] [DEBUG] * Given a source file with a function of "55" statements
+11-12-2026 15:56:55.595 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.610 [Gauge] [DEBUG] * Then the issue type "long_function" appears "1" times
+
+11-12-2026 15:56:55.615 [Gauge] [INFO] ## The quality score is an integer and never drops below zero
+11-12-2026 15:56:55.617 [Gauge] [DEBUG] * Given a source file with "30" undocumented functions each taking "1" untyped parameters
+11-12-2026 15:56:55.622 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.642 [Gauge] [DEBUG] * Then the quality score is "0"
+11-12-2026 15:56:55.644 [Gauge] [DEBUG] * Then the score is an integer
+11-12-2026 15:56:55.648 [Gauge] [DEBUG] * Then the file has no main guard
+
+11-12-2026 15:56:55.652 [Gauge] [INFO] ## Syntax errors are recorded and valid files are still analyzed
+11-12-2026 15:56:55.654 [Gauge] [DEBUG] * Given a folder with a valid module and a module with a syntax error
+11-12-2026 15:56:55.660 [Gauge] [DEBUG] * When both files are analyzed together
+11-12-2026 15:56:55.700 [python] [ERROR] Syntax error in C:\Users\Admin\AppData\Local\Temp\gauge_cqa_a3h5uxos\broken.py: invalid syntax (broken.py, line 1)
+11-12-2026 15:56:55.700 [python] [ERROR] Failed to analyze C:\Users\Admin\AppData\Local\Temp\gauge_cqa_a3h5uxos\broken.py: invalid syntax (broken.py, line 1)
+11-12-2026 15:56:55.701 [Gauge] [DEBUG] * Then the analyzed file names are "good.py"
+11-12-2026 15:56:55.704 [Gauge] [DEBUG] * Then the number of recorded failures is "1"
+
+11-12-2026 15:56:55.709 [Gauge] [INFO] ## A missing file raises FileNotFoundError
+11-12-2026 15:56:55.711 [Gauge] [DEBUG] * Given a path to a file that does not exist
+11-12-2026 15:56:55.714 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.717 [Gauge] [DEBUG] * Then analysis fails with "FileNotFoundError"
+11-12-2026 15:56:55.722 [Gauge] [INFO] # Assistant specification
+11-12-2026 15:56:55.724 [Gauge] [INFO] ## Suggestions are deduplicated per type and element
+11-12-2026 15:56:55.725 [Gauge] [DEBUG] * Given a source file with "12" undocumented functions each taking "3" untyped parameters
+11-12-2026 15:56:55.730 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.778 [Gauge] [DEBUG] * Then the score is below "60"
+11-12-2026 15:56:55.781 [Gauge] [DEBUG] * When suggestions are generated
+11-12-2026 15:56:55.784 [Gauge] [DEBUG] * Then the parameter-hint suggestion count is "12"
+11-12-2026 15:56:55.786 [Gauge] [DEBUG] * Then a priority suggestion is included
+
+11-12-2026 15:56:55.792 [Gauge] [INFO] ## Generated contract tests pass on unchanged source
+11-12-2026 15:56:55.794 [Gauge] [DEBUG] * Given the source file "specs/data/add.py"
+11-12-2026 15:56:55.799 [Gauge] [DEBUG] * When a contract test module is generated
+11-12-2026 15:56:55.816 [Gauge] [DEBUG] * When the generated tests are run
+11-12-2026 15:56:55.838 [Gauge] [DEBUG] * Then the generated test names are "test_add_signature"
+11-12-2026 15:56:55.840 [Gauge] [DEBUG] * Then every generated test passes
+
+11-12-2026 15:56:55.852 [Gauge] [INFO] ## Generated contract tests fail when the signature changes
+11-12-2026 15:56:55.854 [Gauge] [DEBUG] * Given the source file "specs/data/add.py"
+11-12-2026 15:56:55.860 [Gauge] [DEBUG] * When a contract test module is generated
+11-12-2026 15:56:55.869 [Gauge] [DEBUG] * When the source file gains a third parameter
+11-12-2026 15:56:55.873 [Gauge] [DEBUG] * When the generated tests are run
+11-12-2026 15:56:55.893 [Gauge] [DEBUG] * Then the generated test "test_add_signature" fails
+11-12-2026 15:56:55.913 [Gauge] [INFO] # Report specification
+11-12-2026 15:56:55.926 [Gauge] [INFO] ## Text report includes issue breakdown and failures
+11-12-2026 15:56:55.929 [Gauge] [DEBUG] * Given the source file "specs/data/one_param.py"
+11-12-2026 15:56:55.931 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:56:55.948 [Gauge] [DEBUG] * When a text report is generated with failure "broken.py" and error "invalid syntax"
+11-12-2026 15:56:55.967 [Gauge] [DEBUG] * Then the report contains "ISSUES BY TYPE"
+11-12-2026 15:56:55.969 [Gauge] [DEBUG] * Then the report contains "missing_param_hint"
+11-12-2026 15:56:55.972 [Gauge] [DEBUG] * Then the report contains "FILES NOT ANALYZED (1)"
+11-12-2026 15:56:55.974 [Gauge] [DEBUG] * Then the report contains "broken.py: invalid syntax"
+11-12-2026 15:56:55.985 [Gauge] [INFO] # Scanner specification
+11-12-2026 15:56:55.987 [Gauge] [INFO] ## Folder scans skip virtualenv and cache folders
+11-12-2026 15:56:55.989 [Gauge] [DEBUG] * Given a folder tree with a module in "app" and modules in ".venv" and "__pycache__"
+11-12-2026 15:56:55.996 [Gauge] [DEBUG] * When the folder is scanned
+11-12-2026 15:56:56.000 [Gauge] [DEBUG] * Then the found file names are "core.py"
+
+11-12-2026 15:56:56.007 [Gauge] [INFO] ## Collecting files and folders together does not duplicate files
+11-12-2026 15:56:56.010 [Gauge] [DEBUG] * Given a folder containing "a.py" and "notes.txt"
+11-12-2026 15:56:56.016 [Gauge] [DEBUG] * When the folder and its files are collected together
+11-12-2026 15:56:56.020 [python] [ERROR] Skipping 'C:\Users\Admin\AppData\Local\Temp\gauge_cqa_f963fgg4\selection\notes.txt': not a Python file or folder
+11-12-2026 15:56:56.021 [Gauge] [DEBUG] * Then the found file names are "a.py"
+11-12-2026 15:56:56.029 [python] [DEBUG] KillProcessrequest received
+11-12-2026 15:56:56.030 [Gauge] [INFO] Specifications:	4 executed	4 passed	0 failed	0 skipped
+11-12-2026 15:56:56.030 [Gauge] [INFO] Scenarios:	13 executed	13 passed	0 failed	0 skipped
+11-12-2026 15:56:56.030 [Gauge] [INFO] 
+Total time taken: 653ms
+11-12-2026 15:58:46.157 [Gauge] [DEBUG] Created gauge_screenshots_dir at C:\Users\Admin\Downloads\New folder\project\.gauge\screenshots
+11-12-2026 15:58:46.160 [Gauge] [DEBUG] Plugin python is already installed.
+11-12-2026 15:58:46.161 [Gauge] [DEBUG] Parsing started.
+11-12-2026 15:58:46.161 [Gauge] [DEBUG] Started concepts parsing.
+11-12-2026 15:58:46.171 [Gauge] [DEBUG] 0 concepts parsing completed.
+11-12-2026 15:58:46.173 [Gauge] [DEBUG] Started specifications parsing.
+11-12-2026 15:58:46.178 [Gauge] [DEBUG] 4 specifications parsing completed.
+11-12-2026 15:58:46.178 [Gauge] [DEBUG] Parsing completed.
+11-12-2026 15:58:47.506 [Gauge] [DEBUG] Checking updates...
+11-12-2026 15:58:47.510 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=html-report,python,screenshot&o=windows&a=amd64
+11-12-2026 15:58:47.753 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=windows&a=amd64
+11-12-2026 15:58:47.865 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python,screenshot&o=windows&a=amd64
+11-12-2026 15:58:48.857 [python] [INFO] Python: 3.10.11
+11-12-2026 15:58:48.857 [python] [DEBUG] Loading step implementations from C:\Users\Admin\Downloads\New folder\project\step_impl dirs.
+11-12-2026 15:58:49.320 [python] [DEBUG] Starting grpc server..
+11-12-2026 15:58:49.331 [Gauge] [DEBUG] Attempting to connect to grpc server at port: 58247
+11-12-2026 15:58:49.331 [Gauge] [DEBUG] Successfully made the connection with runner with port: 58247
+11-12-2026 15:58:49.331 [Gauge] [DEBUG] Validation started.
+11-12-2026 15:58:49.366 [Gauge] [DEBUG] Validation completed.
+11-12-2026 15:58:49.367 [Gauge] [DEBUG] Run started
+11-12-2026 15:58:49.367 [Gauge] [DEBUG] Initialising suite data store.
+11-12-2026 15:58:49.395 [Gauge] [INFO] # Analyzer specification
+11-12-2026 15:58:49.398 [Gauge] [INFO] ## Counts functions, methods, classes and imports once
+11-12-2026 15:58:49.401 [Gauge] [DEBUG] * Given the source file "specs/data/counts.py"
+11-12-2026 15:58:49.408 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.415 [Gauge] [DEBUG] * Then the function count is "3"
+11-12-2026 15:58:49.418 [Gauge] [DEBUG] * Then the class count is "1"
+11-12-2026 15:58:49.420 [Gauge] [DEBUG] * Then the import count is "2"
+11-12-2026 15:58:49.423 [Gauge] [DEBUG] * Then there are no issues
+11-12-2026 15:58:49.425 [Gauge] [DEBUG] * Then the quality score is "100"
+
+11-12-2026 15:58:49.430 [Gauge] [INFO] ## Methods skip self and flag missing docstrings and parameter hints
+11-12-2026 15:58:49.432 [Gauge] [DEBUG] * Given the source file "specs/data/method_hints.py"
+11-12-2026 15:58:49.438 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.444 [Gauge] [DEBUG] * Then the issue type "missing_docstring" appears "1" times
+11-12-2026 15:58:49.448 [Gauge] [DEBUG] * Then the issue type "missing_param_hint" appears "1" times
+11-12-2026 15:58:49.453 [Gauge] [DEBUG] * Then the issue type "missing_return_hint" does not appear
+
+11-12-2026 15:58:49.458 [Gauge] [INFO] ## Bare except and mutable default arguments are flagged
+11-12-2026 15:58:49.460 [Gauge] [DEBUG] * Given the source file "specs/data/risky.py"
+11-12-2026 15:58:49.466 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.470 [Gauge] [DEBUG] * Then the issue type "bare_except" appears "1" times
+11-12-2026 15:58:49.473 [Gauge] [DEBUG] * Then the issue type "mutable_default" appears "1" times
+
+11-12-2026 15:58:49.480 [Gauge] [INFO] ## Functions longer than 50 statements are flagged
+11-12-2026 15:58:49.482 [Gauge] [DEBUG] * Given a source file with a function of "55" statements
+11-12-2026 15:58:49.487 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.495 [Gauge] [DEBUG] * Then the issue type "long_function" appears "1" times
+
+11-12-2026 15:58:49.501 [Gauge] [INFO] ## The quality score is an integer and never drops below zero
+11-12-2026 15:58:49.503 [Gauge] [DEBUG] * Given a source file with "30" undocumented functions each taking "1" untyped parameters
+11-12-2026 15:58:49.509 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.517 [Gauge] [DEBUG] * Then the quality score is "0"
+11-12-2026 15:58:49.520 [Gauge] [DEBUG] * Then the score is an integer
+11-12-2026 15:58:49.523 [Gauge] [DEBUG] * Then the file has no main guard
+
+11-12-2026 15:58:49.527 [Gauge] [INFO] ## Syntax errors are recorded and valid files are still analyzed
+11-12-2026 15:58:49.529 [Gauge] [DEBUG] * Given a folder with a valid module and a module with a syntax error
+11-12-2026 15:58:49.535 [Gauge] [DEBUG] * When both files are analyzed together
+11-12-2026 15:58:49.540 [python] [ERROR] Syntax error in C:\Users\Admin\AppData\Local\Temp\gauge_cqa_1p6h58y3\broken.py: invalid syntax (broken.py, line 1)
+11-12-2026 15:58:49.540 [python] [ERROR] Failed to analyze C:\Users\Admin\AppData\Local\Temp\gauge_cqa_1p6h58y3\broken.py: invalid syntax (broken.py, line 1)
+11-12-2026 15:58:49.543 [Gauge] [DEBUG] * Then the analyzed file names are "good.py"
+11-12-2026 15:58:49.545 [Gauge] [DEBUG] * Then the number of recorded failures is "1"
+
+11-12-2026 15:58:49.553 [Gauge] [INFO] ## A missing file raises FileNotFoundError
+11-12-2026 15:58:49.555 [Gauge] [DEBUG] * Given a path to a file that does not exist
+11-12-2026 15:58:49.558 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.561 [Gauge] [DEBUG] * Then analysis fails with "FileNotFoundError"
+11-12-2026 15:58:49.567 [Gauge] [INFO] # Assistant specification
+11-12-2026 15:58:49.568 [Gauge] [INFO] ## Suggestions are deduplicated per type and element
+11-12-2026 15:58:49.570 [Gauge] [DEBUG] * Given a source file with "12" undocumented functions each taking "3" untyped parameters
+11-12-2026 15:58:49.575 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.581 [Gauge] [DEBUG] * Then the score is below "60"
+11-12-2026 15:58:49.583 [Gauge] [DEBUG] * When suggestions are generated
+11-12-2026 15:58:49.586 [Gauge] [DEBUG] * Then the parameter-hint suggestion count is "12"
+11-12-2026 15:58:49.588 [Gauge] [DEBUG] * Then a priority suggestion is included
+
+11-12-2026 15:58:49.592 [Gauge] [INFO] ## Generated contract tests pass on unchanged source
+11-12-2026 15:58:49.594 [Gauge] [DEBUG] * Given the source file "specs/data/add.py"
+11-12-2026 15:58:49.603 [Gauge] [DEBUG] * When a contract test module is generated
+11-12-2026 15:58:49.611 [Gauge] [DEBUG] * When the generated tests are run
+11-12-2026 15:58:49.624 [Gauge] [DEBUG] * Then the generated test names are "test_add_signature"
+11-12-2026 15:58:49.627 [Gauge] [DEBUG] * Then every generated test passes
+
+11-12-2026 15:58:49.635 [Gauge] [INFO] ## Generated contract tests fail when the signature changes
+11-12-2026 15:58:49.637 [Gauge] [DEBUG] * Given the source file "specs/data/add.py"
+11-12-2026 15:58:49.643 [Gauge] [DEBUG] * When a contract test module is generated
+11-12-2026 15:58:49.651 [Gauge] [DEBUG] * When the source file gains a third parameter
+11-12-2026 15:58:49.655 [Gauge] [DEBUG] * When the generated tests are run
+11-12-2026 15:58:49.670 [Gauge] [DEBUG] * Then the generated test "test_add_signature" fails
+11-12-2026 15:58:49.678 [Gauge] [INFO] # Report specification
+11-12-2026 15:58:49.680 [Gauge] [INFO] ## Text report includes issue breakdown and failures
+11-12-2026 15:58:49.682 [Gauge] [DEBUG] * Given the source file "specs/data/one_param.py"
+11-12-2026 15:58:49.688 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 15:58:49.693 [Gauge] [DEBUG] * When a text report is generated with failure "broken.py" and error "invalid syntax"
+11-12-2026 15:58:49.723 [Gauge] [DEBUG] * Then the report contains "ISSUES BY TYPE"
+11-12-2026 15:58:49.725 [Gauge] [DEBUG] * Then the report contains "missing_param_hint"
+11-12-2026 15:58:49.728 [Gauge] [DEBUG] * Then the report contains "FILES NOT ANALYZED (1)"
+11-12-2026 15:58:49.731 [Gauge] [DEBUG] * Then the report contains "broken.py: invalid syntax"
+11-12-2026 15:58:49.737 [Gauge] [INFO] # Scanner specification
+11-12-2026 15:58:49.738 [Gauge] [INFO] ## Folder scans skip virtualenv and cache folders
+11-12-2026 15:58:49.740 [Gauge] [DEBUG] * Given a folder tree with a module in "app" and modules in ".venv" and "__pycache__"
+11-12-2026 15:58:49.747 [Gauge] [DEBUG] * When the folder is scanned
+11-12-2026 15:58:49.752 [Gauge] [DEBUG] * Then the found file names are "core.py"
+
+11-12-2026 15:58:49.760 [Gauge] [INFO] ## Collecting files and folders together does not duplicate files
+11-12-2026 15:58:49.762 [Gauge] [DEBUG] * Given a folder containing "a.py" and "notes.txt"
+11-12-2026 15:58:49.767 [Gauge] [DEBUG] * When the folder and its files are collected together
+11-12-2026 15:58:49.771 [python] [ERROR] Skipping 'C:\Users\Admin\AppData\Local\Temp\gauge_cqa_3ga_1srf\selection\notes.txt': not a Python file or folder
+11-12-2026 15:58:49.772 [Gauge] [DEBUG] * Then the found file names are "a.py"
+11-12-2026 15:58:49.780 [python] [DEBUG] KillProcessrequest received
+11-12-2026 15:58:49.781 [Gauge] [INFO] Specifications:	4 executed	4 passed	0 failed	0 skipped
+11-12-2026 15:58:49.781 [Gauge] [INFO] Scenarios:	13 executed	13 passed	0 failed	0 skipped
+11-12-2026 15:58:49.781 [Gauge] [INFO] 
+Total time taken: 412ms
+11-12-2026 16:05:29.763 [Gauge] [DEBUG] Created gauge_screenshots_dir at C:\Users\Admin\Downloads\New folder\project\.gauge\screenshots
+11-12-2026 16:05:29.765 [Gauge] [DEBUG] Plugin python is already installed.
+11-12-2026 16:05:29.766 [Gauge] [DEBUG] Parsing started.
+11-12-2026 16:05:29.766 [Gauge] [DEBUG] Started concepts parsing.
+11-12-2026 16:05:29.773 [Gauge] [DEBUG] 0 concepts parsing completed.
+11-12-2026 16:05:29.774 [Gauge] [DEBUG] Started specifications parsing.
+11-12-2026 16:05:29.776 [Gauge] [DEBUG] 4 specifications parsing completed.
+11-12-2026 16:05:29.776 [Gauge] [DEBUG] Parsing completed.
+11-12-2026 16:05:29.921 [Gauge] [DEBUG] Checking updates...
+11-12-2026 16:05:29.924 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/html-report?l=python&p=html-report,python,screenshot&o=windows&a=amd64
+11-12-2026 16:05:30.108 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/python?l=python&p=html-report,python,screenshot&o=windows&a=amd64
+11-12-2026 16:05:30.421 [Gauge] [DEBUG] Downloading https://downloads.gauge.org/plugin/screenshot?l=python&p=html-report,python,screenshot&o=windows&a=amd64
+11-12-2026 16:05:31.179 [python] [INFO] Python: 3.10.11
+11-12-2026 16:05:31.179 [python] [DEBUG] Loading step implementations from C:\Users\Admin\Downloads\New folder\project\step_impl dirs.
+11-12-2026 16:05:31.630 [python] [DEBUG] Starting grpc server..
+11-12-2026 16:05:31.640 [Gauge] [DEBUG] Attempting to connect to grpc server at port: 58460
+11-12-2026 16:05:31.640 [Gauge] [DEBUG] Successfully made the connection with runner with port: 58460
+11-12-2026 16:05:31.640 [Gauge] [DEBUG] Validation started.
+11-12-2026 16:05:31.672 [Gauge] [DEBUG] Validation completed.
+11-12-2026 16:05:31.672 [Gauge] [DEBUG] Run started
+11-12-2026 16:05:31.672 [Gauge] [DEBUG] Initialising suite data store.
+11-12-2026 16:05:31.702 [Gauge] [INFO] # Analyzer specification
+11-12-2026 16:05:31.704 [Gauge] [INFO] ## Counts functions, methods, classes and imports once
+11-12-2026 16:05:31.706 [Gauge] [DEBUG] * Given the source file "specs/data/counts.py"
+11-12-2026 16:05:31.711 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.717 [Gauge] [DEBUG] * Then the function count is "3"
+11-12-2026 16:05:31.720 [Gauge] [DEBUG] * Then the class count is "1"
+11-12-2026 16:05:31.722 [Gauge] [DEBUG] * Then the import count is "2"
+11-12-2026 16:05:31.725 [Gauge] [DEBUG] * Then there are no issues
+11-12-2026 16:05:31.727 [Gauge] [DEBUG] * Then the quality score is "100"
+
+11-12-2026 16:05:31.732 [Gauge] [INFO] ## Methods skip self and flag missing docstrings and parameter hints
+11-12-2026 16:05:31.733 [Gauge] [DEBUG] * Given the source file "specs/data/method_hints.py"
+11-12-2026 16:05:31.738 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.743 [Gauge] [DEBUG] * Then the issue type "missing_docstring" appears "1" times
+11-12-2026 16:05:31.746 [Gauge] [DEBUG] * Then the issue type "missing_param_hint" appears "1" times
+11-12-2026 16:05:31.749 [Gauge] [DEBUG] * Then the issue type "missing_return_hint" does not appear
+
+11-12-2026 16:05:31.753 [Gauge] [INFO] ## Bare except and mutable default arguments are flagged
+11-12-2026 16:05:31.755 [Gauge] [DEBUG] * Given the source file "specs/data/risky.py"
+11-12-2026 16:05:31.760 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.765 [Gauge] [DEBUG] * Then the issue type "bare_except" appears "1" times
+11-12-2026 16:05:31.767 [Gauge] [DEBUG] * Then the issue type "mutable_default" appears "1" times
+
+11-12-2026 16:05:31.772 [Gauge] [INFO] ## Functions longer than 50 statements are flagged
+11-12-2026 16:05:31.775 [Gauge] [DEBUG] * Given a source file with a function of "55" statements
+11-12-2026 16:05:31.779 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.787 [Gauge] [DEBUG] * Then the issue type "long_function" appears "1" times
+
+11-12-2026 16:05:31.791 [Gauge] [INFO] ## The quality score is an integer and never drops below zero
+11-12-2026 16:05:31.795 [Gauge] [DEBUG] * Given a source file with "30" undocumented functions each taking "1" untyped parameters
+11-12-2026 16:05:31.800 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.805 [Gauge] [DEBUG] * Then the quality score is "0"
+11-12-2026 16:05:31.807 [Gauge] [DEBUG] * Then the score is an integer
+11-12-2026 16:05:31.810 [Gauge] [DEBUG] * Then the file has no main guard
+
+11-12-2026 16:05:31.815 [Gauge] [INFO] ## Syntax errors are recorded and valid files are still analyzed
+11-12-2026 16:05:31.817 [Gauge] [DEBUG] * Given a folder with a valid module and a module with a syntax error
+11-12-2026 16:05:31.822 [Gauge] [DEBUG] * When both files are analyzed together
+11-12-2026 16:05:31.827 [python] [ERROR] Syntax error in C:\Users\Admin\AppData\Local\Temp\gauge_cqa_pa2ofrfw\broken.py: invalid syntax (broken.py, line 1)
+11-12-2026 16:05:31.827 [python] [ERROR] Failed to analyze C:\Users\Admin\AppData\Local\Temp\gauge_cqa_pa2ofrfw\broken.py: invalid syntax (broken.py, line 1)
+11-12-2026 16:05:31.828 [Gauge] [DEBUG] * Then the analyzed file names are "good.py"
+11-12-2026 16:05:31.830 [Gauge] [DEBUG] * Then the number of recorded failures is "1"
+
+11-12-2026 16:05:31.835 [Gauge] [INFO] ## A missing file raises FileNotFoundError
+11-12-2026 16:05:31.837 [Gauge] [DEBUG] * Given a path to a file that does not exist
+11-12-2026 16:05:31.840 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.843 [Gauge] [DEBUG] * Then analysis fails with "FileNotFoundError"
+11-12-2026 16:05:31.847 [Gauge] [INFO] # Assistant specification
+11-12-2026 16:05:31.849 [Gauge] [INFO] ## Suggestions are deduplicated per type and element
+11-12-2026 16:05:31.850 [Gauge] [DEBUG] * Given a source file with "12" undocumented functions each taking "3" untyped parameters
+11-12-2026 16:05:31.855 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.860 [Gauge] [DEBUG] * Then the score is below "60"
+11-12-2026 16:05:31.862 [Gauge] [DEBUG] * When suggestions are generated
+11-12-2026 16:05:31.865 [Gauge] [DEBUG] * Then the parameter-hint suggestion count is "12"
+11-12-2026 16:05:31.867 [Gauge] [DEBUG] * Then a priority suggestion is included
+
+11-12-2026 16:05:31.873 [Gauge] [INFO] ## Generated contract tests pass on unchanged source
+11-12-2026 16:05:31.875 [Gauge] [DEBUG] * Given the source file "specs/data/add.py"
+11-12-2026 16:05:31.881 [Gauge] [DEBUG] * When a contract test module is generated
+11-12-2026 16:05:31.888 [Gauge] [DEBUG] * When the generated tests are run
+11-12-2026 16:05:31.900 [Gauge] [DEBUG] * Then the generated test names are "test_add_signature"
+11-12-2026 16:05:31.903 [Gauge] [DEBUG] * Then every generated test passes
+
+11-12-2026 16:05:31.910 [Gauge] [INFO] ## Generated contract tests fail when the signature changes
+11-12-2026 16:05:31.912 [Gauge] [DEBUG] * Given the source file "specs/data/add.py"
+11-12-2026 16:05:31.917 [Gauge] [DEBUG] * When a contract test module is generated
+11-12-2026 16:05:31.923 [Gauge] [DEBUG] * When the source file gains a third parameter
+11-12-2026 16:05:31.927 [Gauge] [DEBUG] * When the generated tests are run
+11-12-2026 16:05:31.942 [Gauge] [DEBUG] * Then the generated test "test_add_signature" fails
+11-12-2026 16:05:31.951 [Gauge] [INFO] # Report specification
+11-12-2026 16:05:31.953 [Gauge] [INFO] ## Text report includes issue breakdown and failures
+11-12-2026 16:05:31.955 [Gauge] [DEBUG] * Given the source file "specs/data/one_param.py"
+11-12-2026 16:05:31.960 [Gauge] [DEBUG] * When it is analyzed
+11-12-2026 16:05:31.965 [Gauge] [DEBUG] * When a text report is generated with failure "broken.py" and error "invalid syntax"
+11-12-2026 16:05:31.991 [Gauge] [DEBUG] * Then the report contains "ISSUES BY TYPE"
+11-12-2026 16:05:31.994 [Gauge] [DEBUG] * Then the report contains "missing_param_hint"
+11-12-2026 16:05:31.997 [Gauge] [DEBUG] * Then the report contains "FILES NOT ANALYZED (1)"
+11-12-2026 16:05:31.999 [Gauge] [DEBUG] * Then the report contains "broken.py: invalid syntax"
+11-12-2026 16:05:32.006 [Gauge] [INFO] # Scanner specification
+11-12-2026 16:05:32.007 [Gauge] [INFO] ## Folder scans skip virtualenv and cache folders
+11-12-2026 16:05:32.009 [Gauge] [DEBUG] * Given a folder tree with a module in "app" and modules in ".venv" and "__pycache__"
+11-12-2026 16:05:32.016 [Gauge] [DEBUG] * When the folder is scanned
+11-12-2026 16:05:32.020 [Gauge] [DEBUG] * Then the found file names are "core.py"
+
+11-12-2026 16:05:32.027 [Gauge] [INFO] ## Collecting files and folders together does not duplicate files
+11-12-2026 16:05:32.029 [Gauge] [DEBUG] * Given a folder containing "a.py" and "notes.txt"
+11-12-2026 16:05:32.034 [Gauge] [DEBUG] * When the folder and its files are collected together
+11-12-2026 16:05:32.038 [python] [ERROR] Skipping 'C:\Users\Admin\AppData\Local\Temp\gauge_cqa_7cwyw7_i\selection\notes.txt': not a Python file or folder
+11-12-2026 16:05:32.039 [Gauge] [DEBUG] * Then the found file names are "a.py"
+11-12-2026 16:05:32.046 [python] [DEBUG] KillProcessrequest received
+11-12-2026 16:05:32.047 [Gauge] [INFO] Specifications:	4 executed	4 passed	0 failed	0 skipped
+11-12-2026 16:05:32.047 [Gauge] [INFO] Scenarios:	13 executed	13 passed	0 failed	0 skipped
+11-12-2026 16:05:32.047 [Gauge] [INFO] 
+Total time taken: 372ms
